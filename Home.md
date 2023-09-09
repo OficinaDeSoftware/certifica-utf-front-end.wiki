@@ -16,7 +16,7 @@ mas que não serão versionados no GIT, isso é muito importante em casos de dad
 2. **GOOGLE_CLIENT_SECRET** <br>
    Descrição: Chave secreta gerada pelo google cloud API.
 3. **NEXTAUTH_URL** <br>
-   * Descrição:URL base da aplicação, necessário para que funcione a autenticação.
+   * Descrição: URL base da aplicação, necessário para que funcione a autenticação.
    * Exemplo: **http://localhost:3000**
 4. **NEXTAUTH_SECRET** <br>
    * Descrição: Usado para criptografar o JWT NextAuth.js e para fazer hash de tokens de verificação de e-mail. 
