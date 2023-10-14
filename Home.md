@@ -21,3 +21,5 @@ mas que não serão versionados no GIT, isso é muito importante em casos de dad
 4. **NEXTAUTH_SECRET** <br>
    * Descrição: Usado para criptografar o JWT NextAuth.js e para fazer hash de tokens de verificação de e-mail. 
    * Exemplo: BATATINHA@123
+5. **API_BASE_URL** <br>
+   * Valor: http://localhost:8080
