@@ -21,5 +21,8 @@ mas que não serão versionados no GIT, isso é muito importante em casos de dad
 4. **NEXTAUTH_SECRET** <br>
    * Descrição: Usado para criptografar o JWT NextAuth.js e para fazer hash de tokens de verificação de e-mail. 
    * Exemplo: BATATINHA@123
-5. **API_BASE_URL** <br>
-   * Valor: http://localhost:8080
+5. **NEXT_PUBLIC_API_BASE_URL** <br>
+   * Valor: 
+     * API Local (servidor backend executando na sua máquina) : http://localhost:8080
+     * API no Render (pode levar um tempo para o servidor iniciar) : https://emissorcertificadosbackend.onrender.com/
+   * Observação: É necessário que essa variável comece com **NEXT_PUBLIC_** para que o Client consiga visualizar, como é apenas o link da API, não deve causar problemas.
